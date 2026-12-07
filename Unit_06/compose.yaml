@@ -1,0 +1,7 @@
+# Start:  docker compose up -d --build     Shell:  docker compose exec btcdeb bash     Stop:  docker compose down
+services:
+  btcdeb:
+    build: .
+    container_name: btcdeb
+    volumes: [".:/Unit_06"]          # this folder is shared with the container
+    command: sleep infinity
